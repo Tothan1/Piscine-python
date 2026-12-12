@@ -26,7 +26,7 @@ class Plant:
             print(
                 f"Stats: {self._callGrow} grow, "
                 f"{self._callAge} age, {self._callShow} show"
-                )
+            )
 
     def __init__(self, name: str, height: float, AgeDay: int):
         self._name = name
@@ -134,7 +134,7 @@ class Tree(Plant):
         print(
             f"Tree {self._name} now produces a shade of {self._height}."
             "0cm long and {self._trunk_diameter}.0cm wide."
-            )
+        )
         self._stats.count_shade()
 
     def show(self):
