@@ -11,7 +11,7 @@ def input_temperature(temp_str: str) -> int:
 
 
 def test_temperature() -> None:
-    print("Input data is '25'")
+    print("\nInput data is '25'")
     try:
         input_temperature('25')
         print(f"Temperature is now {input_temperature('25')}°C\n")
